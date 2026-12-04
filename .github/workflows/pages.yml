@@ -44,6 +44,7 @@ jobs:
           cp reviews.json _site/ 2>/dev/null || true
           cp -r certs _site/
           cp -r assets _site/
+          cp -r files site external _site/
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
